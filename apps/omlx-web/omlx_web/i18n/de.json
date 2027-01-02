@@ -1326,6 +1326,8 @@
   "settings.models.table.status_unload": "Entladen",
   "settings.models.table.status_load": "Laden",
   "settings.models.table.status_ready": "Bereit",
+  "settings.models.table.status_failed": "Fehler",
+  "settings.models.table.status_failed_hint": "Beheben Sie die Ursache, wählen Sie „{reload}“ und versuchen Sie es erneut.",
   "settings.models.table.copy_model_name_tooltip": "Modellname kopieren",
   "settings.models.table.sampling_settings_tooltip": "Sampling-Einstellungen",
   "settings.models.badge.ctx_window": "ctx_window:",

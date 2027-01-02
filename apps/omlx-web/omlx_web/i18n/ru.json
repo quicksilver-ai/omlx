@@ -1326,6 +1326,8 @@
   "settings.models.table.status_unload": "Выгрузить",
   "settings.models.table.status_load": "Загрузить",
   "settings.models.table.status_ready": "Готово",
+  "settings.models.table.status_failed": "Ошибка",
+  "settings.models.table.status_failed_hint": "Устраните причину, выберите «{reload}» и повторите попытку.",
   "settings.models.table.copy_model_name_tooltip": "Скопировать название модели",
   "settings.models.table.sampling_settings_tooltip": "Параметры выборки",
   "settings.models.badge.ctx_window": "ctx_window:",

@@ -1326,6 +1326,8 @@
   "settings.models.table.status_unload": "アンロード",
   "settings.models.table.status_load": "ロード",
   "settings.models.table.status_ready": "準備完了",
+  "settings.models.table.status_failed": "失敗",
+  "settings.models.table.status_failed_hint": "原因を修正し、「{reload}」を選択してから、もう一度お試しください。",
   "settings.models.table.copy_model_name_tooltip": "モデル名をコピー",
   "settings.models.table.sampling_settings_tooltip": "サンプリング設定",
   "settings.models.badge.ctx_window": "ctx_window:",

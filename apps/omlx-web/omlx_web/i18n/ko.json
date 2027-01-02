@@ -1326,6 +1326,8 @@
   "settings.models.table.status_unload": "언로드",
   "settings.models.table.status_load": "로드",
   "settings.models.table.status_ready": "준비됨",
+  "settings.models.table.status_failed": "실패",
+  "settings.models.table.status_failed_hint": "원인을 해결하고 ‘{reload}’을 선택한 다음 다시 시도하세요.",
   "settings.models.table.copy_model_name_tooltip": "모델 이름 복사",
   "settings.models.table.sampling_settings_tooltip": "샘플링 설정",
   "settings.models.badge.ctx_window": "ctx_window:",
