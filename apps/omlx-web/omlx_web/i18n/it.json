@@ -1326,6 +1326,8 @@
   "settings.models.table.status_unload": "Rilascia",
   "settings.models.table.status_load": "Carica",
   "settings.models.table.status_ready": "Pronto",
+  "settings.models.table.status_failed": "Errore",
+  "settings.models.table.status_failed_hint": "Correggi la causa, seleziona «{reload}» e riprova.",
   "settings.models.table.copy_model_name_tooltip": "Copia nome modello",
   "settings.models.table.sampling_settings_tooltip": "Impostazioni di campionamento",
   "settings.models.badge.ctx_window": "ctx_window:",

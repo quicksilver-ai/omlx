@@ -45,7 +45,18 @@
             <span x-text="window.t('settings.models.table.status_loaded')"></span>
         </span>
     </template>
-    <template x-if="!{{ model }}.virtual && !{{ model }}.is_loading && !{{ model }}.loaded">
+    {#- The server refuses to load a failed model again until the models are reloaded. Touch has no
+        hover, so there the label stays on the state. -#}
+    <template x-if="!{{ model }}.virtual && !{{ model }}.is_loading && !{{ model }}.loaded && {{ model }}.load_failed">
+        <button @click="loadModel({{ model }}.id)"
+                :data-tip="{{ model }}.load_failure_message + '\n' + window.t('settings.models.table.status_failed_hint').replace('{reload}', window.t('models.manager.reload'))"
+                :class="over ? 'bg-green-100 text-green-700 border-green-200' : 'bg-red-100 text-red-700'"
+                class="model-status">
+            <span :class="over ? 'bg-green-500' : 'bg-red-500'" class="w-1.5 h-1.5 rounded-full"></span>
+            <span x-text="over ? window.t('settings.models.table.status_load') : window.t('settings.models.table.status_failed')"></span>
+        </button>
+    </template>
+    <template x-if="!{{ model }}.virtual && !{{ model }}.is_loading && !{{ model }}.loaded && !{{ model }}.load_failed">
         <button @click="loadModel({{ model }}.id)"
                 :class="over ? 'bg-green-100 text-green-700 border-green-200' : 'bg-white text-neutral-500 border-neutral-200'"
                 class="model-status">

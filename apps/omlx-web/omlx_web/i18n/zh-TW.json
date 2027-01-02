@@ -1326,6 +1326,8 @@
   "settings.models.table.status_unload": "卸載",
   "settings.models.table.status_load": "載入",
   "settings.models.table.status_ready": "就緒",
+  "settings.models.table.status_failed": "失敗",
+  "settings.models.table.status_failed_hint": "請先排除原因並選擇「{reload}」，然後再試一次。",
   "settings.models.table.copy_model_name_tooltip": "複製模型名稱",
   "settings.models.table.sampling_settings_tooltip": "取樣設定",
   "settings.models.badge.ctx_window": "ctx_window:",
